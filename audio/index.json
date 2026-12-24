@@ -6,15 +6,15 @@
    "lesson": 13,
    "day": 1,
    "file": "2026-Q4-13-1.mp3",
-   "bytes": 761511,
-   "seconds": 127
+   "bytes": 1890039,
+   "seconds": 315
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 2,
    "file": "2026-Q4-13-2.mp3",
-   "bytes": 1166284,
+   "bytes": 1164844,
    "seconds": 194
   },
   {
@@ -22,7 +22,7 @@
    "lesson": 13,
    "day": 3,
    "file": "2026-Q4-13-3.mp3",
-   "bytes": 1020128,
+   "bytes": 1018688,
    "seconds": 170
   },
   {
@@ -30,88 +30,88 @@
    "lesson": 13,
    "day": 4,
    "file": "2026-Q4-13-4.mp3",
-   "bytes": 2354008,
-   "seconds": 392
+   "bytes": 2390728,
+   "seconds": 398
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 5,
    "file": "2026-Q4-13-5.mp3",
-   "bytes": 1204310,
-   "seconds": 201
+   "bytes": 1225190,
+   "seconds": 204
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 6,
    "file": "2026-Q4-13-6.mp3",
-   "bytes": 1487128,
-   "seconds": 248
+   "bytes": 1520392,
+   "seconds": 253
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 7,
    "file": "2026-Q4-13-7.mp3",
-   "bytes": 1185570,
-   "seconds": 197
+   "bytes": 1217970,
+   "seconds": 203
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 1,
    "file": "2027-Q1-01-1.mp3",
-   "bytes": 667480,
-   "seconds": 111
+   "bytes": 3936424,
+   "seconds": 656
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 2,
    "file": "2027-Q1-01-2.mp3",
-   "bytes": 1145976,
-   "seconds": 191
+   "bytes": 4188696,
+   "seconds": 698
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 3,
    "file": "2027-Q1-01-3.mp3",
-   "bytes": 886790,
-   "seconds": 148
+   "bytes": 1110566,
+   "seconds": 185
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 4,
    "file": "2027-Q1-01-4.mp3",
-   "bytes": 1661070,
-   "seconds": 277
+   "bytes": 1734222,
+   "seconds": 289
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 5,
    "file": "2027-Q1-01-5.mp3",
-   "bytes": 749118,
-   "seconds": 125
+   "bytes": 821694,
+   "seconds": 137
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 6,
    "file": "2027-Q1-01-6.mp3",
-   "bytes": 1752083,
-   "seconds": 292
+   "bytes": 1825955,
+   "seconds": 304
   },
   {
    "quarter": "2027-Q1",
    "lesson": 1,
    "day": 7,
    "file": "2027-Q1-01-7.mp3",
-   "bytes": 835219,
-   "seconds": 139
+   "bytes": 922771,
+   "seconds": 154
   }
  ]
 }
