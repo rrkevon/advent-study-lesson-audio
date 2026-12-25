@@ -1,20 +1,692 @@
 {
- "count": 14,
+ "count": 98,
  "recordings": [
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 1,
+   "file": "2026-Q4-01-1.mp3",
+   "bytes": 3378695,
+   "seconds": 563
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 2,
+   "file": "2026-Q4-01-2.mp3",
+   "bytes": 1439882,
+   "seconds": 240
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 3,
+   "file": "2026-Q4-01-3.mp3",
+   "bytes": 1696772,
+   "seconds": 283
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 4,
+   "file": "2026-Q4-01-4.mp3",
+   "bytes": 2253767,
+   "seconds": 376
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 5,
+   "file": "2026-Q4-01-5.mp3",
+   "bytes": 2086301,
+   "seconds": 348
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 6,
+   "file": "2026-Q4-01-6.mp3",
+   "bytes": 1743001,
+   "seconds": 290
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 1,
+   "day": 7,
+   "file": "2026-Q4-01-7.mp3",
+   "bytes": 1489987,
+   "seconds": 248
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 1,
+   "file": "2026-Q4-02-1.mp3",
+   "bytes": 3545018,
+   "seconds": 591
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 2,
+   "file": "2026-Q4-02-2.mp3",
+   "bytes": 1464950,
+   "seconds": 244
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 3,
+   "file": "2026-Q4-02-3.mp3",
+   "bytes": 2339735,
+   "seconds": 390
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 4,
+   "file": "2026-Q4-02-4.mp3",
+   "bytes": 1884127,
+   "seconds": 314
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 5,
+   "file": "2026-Q4-02-5.mp3",
+   "bytes": 1861662,
+   "seconds": 310
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 6,
+   "file": "2026-Q4-02-6.mp3",
+   "bytes": 1450697,
+   "seconds": 242
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 2,
+   "day": 7,
+   "file": "2026-Q4-02-7.mp3",
+   "bytes": 1601457,
+   "seconds": 267
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 1,
+   "file": "2026-Q4-03-1.mp3",
+   "bytes": 3890475,
+   "seconds": 648
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 2,
+   "file": "2026-Q4-03-2.mp3",
+   "bytes": 2065997,
+   "seconds": 344
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 3,
+   "file": "2026-Q4-03-3.mp3",
+   "bytes": 2546094,
+   "seconds": 424
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 4,
+   "file": "2026-Q4-03-4.mp3",
+   "bytes": 2371274,
+   "seconds": 395
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 5,
+   "file": "2026-Q4-03-5.mp3",
+   "bytes": 1658035,
+   "seconds": 276
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 6,
+   "file": "2026-Q4-03-6.mp3",
+   "bytes": 1940707,
+   "seconds": 323
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 3,
+   "day": 7,
+   "file": "2026-Q4-03-7.mp3",
+   "bytes": 1765756,
+   "seconds": 294
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 1,
+   "file": "2026-Q4-04-1.mp3",
+   "bytes": 1578987,
+   "seconds": 263
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 2,
+   "file": "2026-Q4-04-2.mp3",
+   "bytes": 1533333,
+   "seconds": 255
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 3,
+   "file": "2026-Q4-04-3.mp3",
+   "bytes": 1188026,
+   "seconds": 198
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 4,
+   "file": "2026-Q4-04-4.mp3",
+   "bytes": 1534792,
+   "seconds": 256
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 5,
+   "file": "2026-Q4-04-5.mp3",
+   "bytes": 1257746,
+   "seconds": 210
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 6,
+   "file": "2026-Q4-04-6.mp3",
+   "bytes": 1456744,
+   "seconds": 243
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 4,
+   "day": 7,
+   "file": "2026-Q4-04-7.mp3",
+   "bytes": 1614429,
+   "seconds": 269
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 1,
+   "file": "2026-Q4-05-1.mp3",
+   "bytes": 1865263,
+   "seconds": 311
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 2,
+   "file": "2026-Q4-05-2.mp3",
+   "bytes": 1219715,
+   "seconds": 203
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 3,
+   "file": "2026-Q4-05-3.mp3",
+   "bytes": 1315759,
+   "seconds": 219
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 4,
+   "file": "2026-Q4-05-4.mp3",
+   "bytes": 1325970,
+   "seconds": 221
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 5,
+   "file": "2026-Q4-05-5.mp3",
+   "bytes": 1448085,
+   "seconds": 241
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 6,
+   "file": "2026-Q4-05-6.mp3",
+   "bytes": 1885565,
+   "seconds": 314
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 5,
+   "day": 7,
+   "file": "2026-Q4-05-7.mp3",
+   "bytes": 1643809,
+   "seconds": 274
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 1,
+   "file": "2026-Q4-06-1.mp3",
+   "bytes": 1293147,
+   "seconds": 215
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 2,
+   "file": "2026-Q4-06-2.mp3",
+   "bytes": 1042582,
+   "seconds": 174
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 3,
+   "file": "2026-Q4-06-3.mp3",
+   "bytes": 1075279,
+   "seconds": 179
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 4,
+   "file": "2026-Q4-06-4.mp3",
+   "bytes": 1234536,
+   "seconds": 206
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 5,
+   "file": "2026-Q4-06-5.mp3",
+   "bytes": 1494597,
+   "seconds": 249
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 6,
+   "file": "2026-Q4-06-6.mp3",
+   "bytes": 952603,
+   "seconds": 159
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 6,
+   "day": 7,
+   "file": "2026-Q4-06-7.mp3",
+   "bytes": 1466528,
+   "seconds": 244
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 1,
+   "file": "2026-Q4-07-1.mp3",
+   "bytes": 2104147,
+   "seconds": 351
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 2,
+   "file": "2026-Q4-07-2.mp3",
+   "bytes": 1641919,
+   "seconds": 274
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 3,
+   "file": "2026-Q4-07-3.mp3",
+   "bytes": 1774259,
+   "seconds": 296
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 4,
+   "file": "2026-Q4-07-4.mp3",
+   "bytes": 1246499,
+   "seconds": 208
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 5,
+   "file": "2026-Q4-07-5.mp3",
+   "bytes": 1254830,
+   "seconds": 209
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 6,
+   "file": "2026-Q4-07-6.mp3",
+   "bytes": 1233527,
+   "seconds": 205
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 7,
+   "day": 7,
+   "file": "2026-Q4-07-7.mp3",
+   "bytes": 1640634,
+   "seconds": 273
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 1,
+   "file": "2026-Q4-08-1.mp3",
+   "bytes": 3324276,
+   "seconds": 554
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 2,
+   "file": "2026-Q4-08-2.mp3",
+   "bytes": 2619971,
+   "seconds": 437
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 3,
+   "file": "2026-Q4-08-3.mp3",
+   "bytes": 1430388,
+   "seconds": 238
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 4,
+   "file": "2026-Q4-08-4.mp3",
+   "bytes": 1771657,
+   "seconds": 295
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 5,
+   "file": "2026-Q4-08-5.mp3",
+   "bytes": 1721260,
+   "seconds": 287
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 6,
+   "file": "2026-Q4-08-6.mp3",
+   "bytes": 2195448,
+   "seconds": 366
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 8,
+   "day": 7,
+   "file": "2026-Q4-08-7.mp3",
+   "bytes": 1600011,
+   "seconds": 267
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 1,
+   "file": "2026-Q4-09-1.mp3",
+   "bytes": 2297977,
+   "seconds": 383
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 2,
+   "file": "2026-Q4-09-2.mp3",
+   "bytes": 2005517,
+   "seconds": 334
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 3,
+   "file": "2026-Q4-09-3.mp3",
+   "bytes": 1367595,
+   "seconds": 228
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 4,
+   "file": "2026-Q4-09-4.mp3",
+   "bytes": 1470702,
+   "seconds": 245
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 5,
+   "file": "2026-Q4-09-5.mp3",
+   "bytes": 1705268,
+   "seconds": 284
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 6,
+   "file": "2026-Q4-09-6.mp3",
+   "bytes": 1274281,
+   "seconds": 212
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 9,
+   "day": 7,
+   "file": "2026-Q4-09-7.mp3",
+   "bytes": 1514472,
+   "seconds": 252
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 1,
+   "file": "2026-Q4-10-1.mp3",
+   "bytes": 2491239,
+   "seconds": 415
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 2,
+   "file": "2026-Q4-10-2.mp3",
+   "bytes": 1967361,
+   "seconds": 328
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 3,
+   "file": "2026-Q4-10-3.mp3",
+   "bytes": 2371420,
+   "seconds": 395
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 4,
+   "file": "2026-Q4-10-4.mp3",
+   "bytes": 2505048,
+   "seconds": 417
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 5,
+   "file": "2026-Q4-10-5.mp3",
+   "bytes": 2166654,
+   "seconds": 361
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 6,
+   "file": "2026-Q4-10-6.mp3",
+   "bytes": 1935689,
+   "seconds": 322
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 10,
+   "day": 7,
+   "file": "2026-Q4-10-7.mp3",
+   "bytes": 1745741,
+   "seconds": 291
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 1,
+   "file": "2026-Q4-11-1.mp3",
+   "bytes": 2156592,
+   "seconds": 359
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 2,
+   "file": "2026-Q4-11-2.mp3",
+   "bytes": 1195798,
+   "seconds": 199
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 3,
+   "file": "2026-Q4-11-3.mp3",
+   "bytes": 2001048,
+   "seconds": 333
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 4,
+   "file": "2026-Q4-11-4.mp3",
+   "bytes": 1436715,
+   "seconds": 239
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 5,
+   "file": "2026-Q4-11-5.mp3",
+   "bytes": 1363699,
+   "seconds": 227
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 6,
+   "file": "2026-Q4-11-6.mp3",
+   "bytes": 1227351,
+   "seconds": 204
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 11,
+   "day": 7,
+   "file": "2026-Q4-11-7.mp3",
+   "bytes": 1923721,
+   "seconds": 321
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 1,
+   "file": "2026-Q4-12-1.mp3",
+   "bytes": 2546100,
+   "seconds": 424
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 2,
+   "file": "2026-Q4-12-2.mp3",
+   "bytes": 1311433,
+   "seconds": 218
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 3,
+   "file": "2026-Q4-12-3.mp3",
+   "bytes": 1918239,
+   "seconds": 320
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 4,
+   "file": "2026-Q4-12-4.mp3",
+   "bytes": 1816297,
+   "seconds": 303
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 5,
+   "file": "2026-Q4-12-5.mp3",
+   "bytes": 1397546,
+   "seconds": 233
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 6,
+   "file": "2026-Q4-12-6.mp3",
+   "bytes": 1307403,
+   "seconds": 218
+  },
+  {
+   "quarter": "2026-Q4",
+   "lesson": 12,
+   "day": 7,
+   "file": "2026-Q4-12-7.mp3",
+   "bytes": 1991831,
+   "seconds": 332
+  },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 1,
    "file": "2026-Q4-13-1.mp3",
-   "bytes": 1890039,
-   "seconds": 315
+   "bytes": 1882119,
+   "seconds": 314
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 2,
    "file": "2026-Q4-13-2.mp3",
-   "bytes": 1164844,
+   "bytes": 1164700,
    "seconds": 194
   },
   {
@@ -22,23 +694,23 @@
    "lesson": 13,
    "day": 3,
    "file": "2026-Q4-13-3.mp3",
-   "bytes": 1018688,
-   "seconds": 170
+   "bytes": 1014080,
+   "seconds": 169
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 4,
    "file": "2026-Q4-13-4.mp3",
-   "bytes": 2390728,
-   "seconds": 398
+   "bytes": 2391736,
+   "seconds": 399
   },
   {
    "quarter": "2026-Q4",
    "lesson": 13,
    "day": 5,
    "file": "2026-Q4-13-5.mp3",
-   "bytes": 1225190,
+   "bytes": 1225334,
    "seconds": 204
   },
   {
@@ -46,7 +718,7 @@
    "lesson": 13,
    "day": 6,
    "file": "2026-Q4-13-6.mp3",
-   "bytes": 1520392,
+   "bytes": 1519384,
    "seconds": 253
   },
   {
@@ -54,7 +726,7 @@
    "lesson": 13,
    "day": 7,
    "file": "2026-Q4-13-7.mp3",
-   "bytes": 1217970,
+   "bytes": 1220562,
    "seconds": 203
   },
   {
@@ -62,7 +734,7 @@
    "lesson": 1,
    "day": 1,
    "file": "2027-Q1-01-1.mp3",
-   "bytes": 3936424,
+   "bytes": 3934552,
    "seconds": 656
   },
   {
@@ -70,7 +742,7 @@
    "lesson": 1,
    "day": 2,
    "file": "2027-Q1-01-2.mp3",
-   "bytes": 4188696,
+   "bytes": 4189272,
    "seconds": 698
   },
   {
@@ -78,7 +750,7 @@
    "lesson": 1,
    "day": 3,
    "file": "2027-Q1-01-3.mp3",
-   "bytes": 1110566,
+   "bytes": 1110854,
    "seconds": 185
   },
   {
@@ -86,7 +758,7 @@
    "lesson": 1,
    "day": 4,
    "file": "2027-Q1-01-4.mp3",
-   "bytes": 1734222,
+   "bytes": 1734366,
    "seconds": 289
   },
   {
@@ -102,7 +774,7 @@
    "lesson": 1,
    "day": 6,
    "file": "2027-Q1-01-6.mp3",
-   "bytes": 1825955,
+   "bytes": 1826099,
    "seconds": 304
   },
   {
@@ -110,7 +782,7 @@
    "lesson": 1,
    "day": 7,
    "file": "2027-Q1-01-7.mp3",
-   "bytes": 922771,
+   "bytes": 923059,
    "seconds": 154
   }
  ]
